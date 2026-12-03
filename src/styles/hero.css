@@ -216,6 +216,14 @@
   font-variant-numeric: tabular-nums;
 }
 
+.hero__stat .hero__stat-sub {
+  margin-top: 1px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--ink-mute);
+}
+
 .hero__stat small {
   margin-left: 2px;
   font-size: 13px;

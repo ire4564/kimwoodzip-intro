@@ -44,7 +44,7 @@ export function createEnCopy({ i, f, account }) {
       stats: [
         { label: 'Followers', value: f.num(i.followers), unit: '' },
         { label: 'Non-follower views', value: f.pct(i.nonFollowerViewShare, 0), unit: '' },
-        { label: 'Avg. Reels reach', value: f.approx(i.reachMean), unit: '' },
+        { label: 'Avg. Reels reach', value: f.approx(i.reachMean), unit: '', sub: `Median ${f.approx(i.reachMedian)}` },
         {
           label: `Reels with ${f.compact(i.bigReach)}+ reach`,
           value: `${i.reelsAboveBigReach} / ${i.reelCount}`,
@@ -112,7 +112,7 @@ export function createEnCopy({ i, f, account }) {
         <>
           Of the last {i.reelCount} Reels, {i.reelsAboveTwiceFollowers} reached more than twice the follower
           count and {i.reelsAboveBigReach} reached over {f.compact(i.bigReach)} accounts, with average reach
-          of about {f.approx(i.reachMean)}. Over the last 90 days,{' '}
+          of about {f.approx(i.reachMean)} (median about {f.approx(i.reachMedian)}). Over the last 90 days,{' '}
           <strong>{f.pct(i.nonFollowerViewShare, 0)} of all views came from non-followers</strong>, which
           shows the account keeps reaching new potential customers.
         </>
@@ -125,7 +125,7 @@ export function createEnCopy({ i, f, account }) {
           label: 'Average reach',
           value: `~${f.approx(i.reachMean)}`,
           unit: '',
-          sub: `About ${i.reachMeanMultiple.toFixed(1)}× the follower count`,
+          sub: `Median ~${f.approx(i.reachMedian)} · about ${i.reachMeanMultiple.toFixed(1)}× followers`,
           tone: 'strong',
         },
         {

@@ -37,7 +37,7 @@ export function createKoCopy({ i, f, account }) {
       stats: [
         { label: '팔로워', value: f.num(i.followers), unit: '명' },
         { label: '비팔로워 조회', value: f.pct(i.nonFollowerViewShare, 0), unit: '' },
-        { label: '릴스 평균 도달', value: f.approx(i.reachMean), unit: '명' },
+        { label: '릴스 평균 도달', value: f.approx(i.reachMean), unit: '명', sub: `중앙 ${f.approx(i.reachMedian)}명` },
         {
           label: `${f.compact(i.bigReach)}+ 도달 릴스`,
           value: `${i.reelsAboveBigReach} / ${i.reelCount}`,
@@ -75,7 +75,7 @@ export function createKoCopy({ i, f, account }) {
         <>
           최근 {i.reelCount}개 릴스 중 {i.reelsAboveTwiceFollowers}개가 팔로워 수의 2배 이상,{' '}
           {i.reelsAboveBigReach}개가 {f.compact(i.bigReach)} 명 이상에게 도달했고 평균 도달은 약{' '}
-          {f.approx(i.reachMean)}명입니다. 최근 90일 계정 전체 조회수의{' '}
+          {f.approx(i.reachMean)}명(중앙 약 {f.approx(i.reachMedian)}명)입니다. 최근 90일 계정 전체 조회수의{' '}
           <strong>{f.pct(i.nonFollowerViewShare, 0)}가 비팔로워</strong>에게서 발생해 신규 잠재고객 도달력이
           확인됩니다.
         </>
@@ -88,7 +88,7 @@ export function createKoCopy({ i, f, account }) {
           label: '평균 도달',
           value: `약 ${f.approx(i.reachMean)}`,
           unit: '명',
-          sub: `팔로워 수의 약 ${i.reachMeanMultiple.toFixed(1)}배`,
+          sub: `중앙 약 ${f.approx(i.reachMedian)}명 · 팔로워 수의 약 ${i.reachMeanMultiple.toFixed(1)}배`,
           tone: 'strong',
         },
         {

@@ -52,6 +52,7 @@ export default function Hero() {
                   {stat.value}
                   {stat.unit && <small>{stat.unit}</small>}
                 </dd>
+                {stat.sub && <dd className="hero__stat-sub">{stat.sub}</dd>}
               </div>
             ))}
           </dl>
