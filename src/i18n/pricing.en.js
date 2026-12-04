@@ -15,12 +15,12 @@ export const usd = {
       ],
     },
   },
-  // 테크(AI): 릴스 $200 · 피드 · 스레드 $120 · 스토리 $40 · 2차 활용 월 $40
+  // 테크(AI): 릴스 $280 · 피드 · 스레드 $120 · 스토리 $40 · 2차 활용 월 $40
   categories: {
     living: { surcharge: 0 },
     tech: {
       surcharge: 80,
-      surchargeByItem: { reels: 40, 'feed-image': 80, thread: 80, story: 30 },
+      surchargeByItem: { reels: 120, 'feed-image': 80, thread: 80, story: 30 },
       extraOverrides: { metaAds: { pricePerMonth: 40 }, detailPage: { pricePerMonth: 40 } },
     },
   },

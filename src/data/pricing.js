@@ -102,7 +102,7 @@ export const products = productGroups.flatMap((group) => group.items)
 // 광고 제품 카테고리 · 계산기에서 가장 먼저 고릅니다.
 // surcharge: 상품 1건마다 기본 단가에 더해지는 금액 (패키지 포함)
 // surchargeByItem: 상품별로 따로 정한 추가 금액
-//   테크: 릴스 250,000 · 스토리 50,000 · 패키지는 구성 단품 합계에서 5% 할인
+//   테크: 릴스 350,000 · 스토리 50,000 · 패키지는 구성 단품 합계에서 5% 할인
 // extraOverrides: 이 카테고리에서만 바뀌는 추가 옵션 값
 export const contentCategories = [
   { id: 'living', label: '리빙', surcharge: 0 },
@@ -111,7 +111,7 @@ export const contentCategories = [
     label: '테크 (AI)',
     surcharge: 100000,
     surchargeByItem: {
-      reels: 50000,
+      reels: 150000,
       story: 40000,
     },
     extraOverrides: {
