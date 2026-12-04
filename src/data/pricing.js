@@ -17,8 +17,8 @@ const baseGroups = [
       {
         id: 'reels',
         name: '릴스',
-        min: 150000,
-        max: 150000,
+        min: 200000,
+        max: 200000,
         hasVideo: true,
       },
     ],
@@ -111,7 +111,7 @@ export const contentCategories = [
     label: '테크 (AI)',
     surcharge: 100000,
     surchargeByItem: {
-      reels: 100000,
+      reels: 50000,
       story: 40000,
     },
     extraOverrides: {
