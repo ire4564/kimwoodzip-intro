@@ -37,7 +37,7 @@ export const recentReels = [
 
 // 계정 전체 (최근 90일)
 export const accountInsights = {
-  followers: 4813,
+  followers: 5129, // 2026-12-07 프로필 기준
   views: 1849000,
   nonFollowerViewShare: 0.955,
   reachedAccounts: 1080000,
