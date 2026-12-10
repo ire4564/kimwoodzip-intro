@@ -32,16 +32,16 @@ const baseGroups = [
       {
         id: 'feed-image',
         name: '인스타 피드',
-        min: 50000,
-        max: 50000,
+        min: 100000,
+        max: 100000,
         desc: '기본 5장 · 최대 10장',
         hasImages: true,
       },
       {
         id: 'thread',
         name: '스레드',
-        min: 50000,
-        max: 50000,
+        min: 100000,
+        max: 100000,
         desc: '기본 5장 · 최대 10장',
         hasImages: true,
       },
@@ -112,6 +112,8 @@ export const contentCategories = [
     surcharge: 100000,
     surchargeByItem: {
       reels: 150000,
+      'feed-image': 50000,
+      thread: 50000,
       story: 40000,
     },
     extraOverrides: {

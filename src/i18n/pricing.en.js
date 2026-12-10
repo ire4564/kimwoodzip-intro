@@ -2,7 +2,7 @@
 // 영어 페이지는 해외 브랜드용 고정 달러 단가를 씁니다. (원화 단가 대비 약 10~15% 높게, $5 단위)
 // 원화 단가를 바꿔도 달러는 자동으로 바뀌지 않으니 이 표도 함께 고쳐 주세요.
 export const usd = {
-  items: { reels: 160, 'feed-image': 40, thread: 40, story: 10 },
+  items: { reels: 160, 'feed-image': 80, thread: 80, story: 10 },
   retention: { '6m': 0, '1y': 25 },
   extras: {
     extraImages: { price: 25 },
@@ -20,7 +20,7 @@ export const usd = {
     living: { surcharge: 0 },
     tech: {
       surcharge: 80,
-      surchargeByItem: { reels: 120, 'feed-image': 80, thread: 80, story: 30 },
+      surchargeByItem: { reels: 120, 'feed-image': 40, thread: 40, story: 30 },
       extraOverrides: { metaAds: { pricePerMonth: 40 }, detailPage: { pricePerMonth: 40 } },
     },
   },

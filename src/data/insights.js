@@ -3,7 +3,7 @@
 // 새 인사이트를 받으면 이 파일의 숫자만 바꾸면 지표 · 근거 문구가 자동으로 다시 계산됩니다.
 
 export const insightsMeta = {
-  collectedAt: '2026-12-03',
+  collectedAt: '2026-12-10',
   reelsLabel: '최근 20개 릴스',
   accountLabel: '계정 전체 · 최근 90일',
 }
@@ -35,16 +35,16 @@ export const recentReels = [
   { no: 20, reach: 1053, views: 1335, likes: 4, comments: 0, saves: 1, shares: 5, visits: 0 },
 ]
 
-// 계정 전체 (최근 90일)
+// 계정 전체 (최근 90일, 2026-12-10 확인) · 릴스 20개는 2026-12-03 확인 값
 export const accountInsights = {
-  followers: 5129, // 2026-12-07 프로필 기준
-  views: 1849000,
-  nonFollowerViewShare: 0.955,
-  reachedAccounts: 1080000,
-  interactions: 128000,
-  nonFollowerInteractionShare: 0.775,
-  profileVisits: 22000,
-  linkTaps: 4111,
+  followers: 5390,
+  views: 2079000,
+  nonFollowerViewShare: 0.949,
+  reachedAccounts: 1145000,
+  interactions: 142000,
+  nonFollowerInteractionShare: 0.774,
+  profileVisits: 26000,
+  linkTaps: 4444,
 }
 
 // 홍보(광고 표기) 콘텐츠 7건 (2026-08-09 ~ 2026-11-24 게시, #광고 · #협찬 · 제품 제공 표기)
