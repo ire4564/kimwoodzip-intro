@@ -21,7 +21,7 @@ export default function Metrics() {
   return (
     <section className="section section--tinted" id="metrics">
       <div className="container">
-        <SectionHead index={2} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
+        <SectionHead index={3} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
 
         <p className="metric-summary">{t.summary}</p>
 

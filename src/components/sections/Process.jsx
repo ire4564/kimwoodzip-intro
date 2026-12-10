@@ -8,7 +8,7 @@ export default function Process() {
   return (
     <section className="section" id="process">
       <div className="container">
-        <SectionHead index={6} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
+        <SectionHead index={7} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
         <dl className="lead-times">
           {t.leadTimes.map((lead) => (
             <div key={lead.label} className="lead-times__item">

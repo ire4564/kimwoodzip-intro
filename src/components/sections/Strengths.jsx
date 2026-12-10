@@ -8,7 +8,7 @@ export default function Strengths() {
   return (
     <section className="section" id="strengths">
       <div className="container">
-        <SectionHead index={3} eyebrow={t.eyebrow} title={t.title} />
+        <SectionHead index={4} eyebrow={t.eyebrow} title={t.title} />
         <blockquote className="pull-quote">{t.quote}</blockquote>
         <ol className="strength-list">
           {t.items.map((item) => (

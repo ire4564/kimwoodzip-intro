@@ -129,7 +129,7 @@ export default function Calculator() {
   return (
     <section className="section section--calc" id="calculator" ref={sectionRef}>
       <div className="container">
-        <SectionHead index={5} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
+        <SectionHead index={6} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
 
         <div className="calc">
           <CalculatorOptions

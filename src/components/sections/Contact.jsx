@@ -10,7 +10,7 @@ export default function Contact() {
     <section className="section section--dark" id="contact">
       <div className="container contact">
         <div>
-          <SectionHead index={7} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
+          <SectionHead index={8} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
           <div className="contact__actions">
             <a className="btn btn--light" href={profile.dmUrl} target="_blank" rel="noreferrer">
               {t.dm}

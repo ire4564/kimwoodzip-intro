@@ -8,6 +8,7 @@ import Metrics from './components/sections/Metrics.jsx'
 import Process from './components/sections/Process.jsx'
 import RateCard from './components/sections/RateCard.jsx'
 import Rationale from './components/sections/Rationale.jsx'
+import Showcase from './components/sections/Showcase.jsx'
 import Strengths from './components/sections/Strengths.jsx'
 import { useCopy } from './i18n/index.jsx'
 
@@ -120,6 +121,7 @@ export default function App() {
       <main>
         <Hero />
         <Audience />
+        <Showcase />
         <Metrics />
         <Strengths />
         <RateCard />

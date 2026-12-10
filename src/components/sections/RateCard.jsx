@@ -9,7 +9,7 @@ export default function RateCard() {
   return (
     <section className="section section--tinted" id="rates">
       <div className="container">
-        <SectionHead index={4} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
+        <SectionHead index={5} eyebrow={t.eyebrow} title={t.title} desc={t.desc} />
 
         <div className="rate-split">
           <div className="panel">
