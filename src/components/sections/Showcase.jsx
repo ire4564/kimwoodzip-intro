@@ -7,8 +7,10 @@ const base = import.meta.env.BASE_URL
 
 // 카드가 화면에 충분히 보일 때만 소리 없이 자동 재생하고, 벗어나면 멈춥니다.
 // 영상은 preload="none"이라 화면에 들어오기 전에는 내려받지 않습니다.
+// 멈춰 있을 때(재생 전 · 화면 밖 · 저전력 모드 등)는 인스타그램 원래 썸네일을 덮어 보여줍니다.
 function ShowcaseCard({ reel, item, t, soundOn, onToggleSound }) {
   const videoRef = useRef(null)
+  const [playing, setPlaying] = useState(false)
 
   useEffect(() => {
     const video = videoRef.current
@@ -52,6 +54,15 @@ function ShowcaseCard({ reel, item, t, soundOn, onToggleSound }) {
           preload="none"
           aria-label={item.title}
           onClick={onToggleSound}
+          onPlaying={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+        />
+        <img
+          className={`showcase-card__cover${playing ? ' is-hidden' : ''}`}
+          src={`${base}showcase/${reel.id}.jpg`}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
         />
         <span className="showcase-card__tag">{item.tag}</span>
         <button
