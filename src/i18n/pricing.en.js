@@ -11,7 +11,7 @@ export const usd = {
     profileLink: {
       periodOptions: [
         { id: 'week', label: '1 week', price: 15 },
-        { id: 'month', label: '1 month', price: 40 },
+        { id: 'month', label: '1 month', price: 45 },
       ],
     },
   },
@@ -87,7 +87,7 @@ export const extraLabels = {
   exclusivity: { name: 'Competitor exclusivity', priceLabel: 'To be discussed' },
   cleanVideo: { name: 'Clean version (no captions)', priceLabel: '30% of the base rate' },
   repost: { name: 'Repost on the brand account', priceLabel: '20% of the base rate' },
-  profileLink: { name: 'Pinned link at the top of the profile', priceLabel: '$15 per week · $40 per month' },
+  profileLink: { name: 'Pinned link at the top of the profile', priceLabel: '$15 per week · $45 per month' },
   rush: { name: 'Rush production (delivery within 1 week)', priceLabel: '20% of the base rate' },
   extraRevision: { name: 'Revisions beyond 2', priceLabel: 'Per revision · to be discussed' },
   extraImages: { name: 'Extra images for feed · Threads (6–10)', priceLabel: '$25 per post' },

@@ -207,10 +207,10 @@ export const extras = [
     type: 'period',
     periodOptions: [
       { id: 'week', label: '1주', price: 20000 },
-      { id: 'month', label: '1개월', price: 50000 },
+      { id: 'month', label: '1개월', price: 60000 },
     ],
     appliesTo: ALL,
-    priceLabel: '1주 20,000원 · 1개월 50,000원',
+    priceLabel: '1주 20,000원 · 1개월 60,000원',
   },
   // 제작 옵션
   {
